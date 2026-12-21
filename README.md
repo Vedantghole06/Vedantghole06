@@ -1,5 +1,25 @@
 # 💫 About Me:
-Hi 👋, I'm Vedant Sunil Ghole<br><br>👋 A passionate Quality Assurance Engineer from Nagpur <br>🌱 I’m currently practicing my skills in Automation Testing as well as Manual Testing<br>
+# Hi 👋, I'm Vedant Sunil Ghole
+
+### 💻 Full Stack Developer | Manual & Automation Testing
+
+I'm a passionate **Full Stack Developer** from Nagpur, India, who enjoys building modern, responsive, and scalable web applications.
+
+- 🚀 Mainly focused on Full Stack Web Development.
+- 💻 Working with React.js, Next.js, Node.js, Express.js, and MongoDB.
+- 🔍 Familiar with Manual Testing and Automation Testing.
+- 🧪 Hands-on experience with Selenium WebDriver (Java) and API Testing using Postman.
+- 🌱 Always learning and exploring new technologies.
+
+### 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, PostgreSQL, MySQL
+- **Testing:** Manual Testing, Selenium WebDriver, Java, Postman
+- **Tools:** Git, GitHub, VS Code, Azure
+
+### 📫 Connect With Me
+- LinkedIn: https://linkedin.com/in/vedant-ghole/
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/vedant_ghole/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vedant-ghole/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vedantghole4@gmail.com) 
