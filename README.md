@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Vedant Sunil Ghole<br><br>👋 A passionate Quality Assurance Engineer from Nagpur <br>🌱 I’m currently practicing my skills in Automation Testing as well as Manual Testing<br>👨‍💻 All of my projects are available at "https://vedant-portfolio-chi.vercel.app"<br>
-
+Hi 👋, I'm Vedant Sunil Ghole<br><br>👋 A passionate Quality Assurance Engineer from Nagpur <br>🌱 I’m currently practicing my skills in Automation Testing as well as Manual Testing<br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/vedant_ghole/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vedant-ghole/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vedantghole4@gmail.com) 
